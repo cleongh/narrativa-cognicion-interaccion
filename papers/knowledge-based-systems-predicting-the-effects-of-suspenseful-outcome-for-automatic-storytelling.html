@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Knowledge-Based Systems Predicting the effects of suspenseful outcome for automatic storytelling · Carlos León Aznar</title>
+  <meta name="description" content="Divulgación sobre narrativa computacional, emoción y aprendizaje en sistemas interactivos." />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-name">Carlos León Aznar</span>
+        <span class="brand-tag">Narrativa · cognición · sistemas interactivos</span>
+      </a>
+      <nav class="nav"><a class="nav-link" href="../index.html">Inicio</a><a class="nav-link" href="../papers.html">Papers</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<p class="breadcrumb"><a href="../papers.html">← Volver a la lista</a></p>
+
+<header class="paper-header">
+  <h1>Knowledge-Based Systems Predicting the effects of suspenseful outcome for automatic storytelling</h1>
+  <div class="meta-row">2020 <span class='dot'>·</span> Knowledge-Based Systems (Elsevier) <span class='dot'>·</span> DOI: 10.1016/j.knosys.2020.106450</div>
+  <div class="cta-row">
+    <a class="btn primary" href="https://doi.org/10.1016/j.knosys.2020.106450">Ver publicación</a><a class="btn" href="https://doi.org/10.1016/j.knosys.2020.106450">DOI</a>
+  </div>
+</header>
+
+<section>
+<p>En la narrativa, el suspense funciona porque hay algo en juego y no sabemos cómo va a acabar. Pero cuando diseñamos sistemas de generación de historias, surge un problema técnico: ¿cómo predecir si una secuencia de eventos generará suspense antes de mostrársela al usuario? Necesitamos un modelo predictivo, no solo una definición.</p>
+
+<p>Este artículo propone un sistema basado en conocimiento para predecir el impacto emocional del suspense. La idea es representar el estado de la historia en cada momento (qué sabe el lector, qué está en peligro, qué opciones tiene el protagonista) y usar esa representación para calcular una puntuación de suspense que permita al sistema elegir qué evento contar a continuación.</p>
+
+<p>El modelo se basa en teorías psicológicas sobre cómo funciona el suspense. No es un modelo estadístico que aprende de datos sin entender nada; es un modelo que implementa hipótesis concretas sobre los mecanismos cognitivos. Por ejemplo: el suspense aumenta cuando el lector percibe que el protagonista tiene pocas opciones y mucho que perder. El suspense disminuye cuando hay demasiadas opciones (porque ninguna parece urgente) o cuando no hay nada importante en juego.</p>
+
+<p>Implementamos estas hipótesis en un sistema que representa las historias como secuencias de estados. Cada estado incluye los eventos que han ocurrido, los que podrían ocurrir, las consecuencias positivas y negativas de cada posibilidad, y el conocimiento que el lector tiene sobre todo eso. Con esa información, el sistema calcula una estimación del suspense y la usa para guiar la generación.</p>
+
+<p>Para validar el modelo hicimos un experimento con participantes humanos. Les presentamos fragmentos de historias que el sistema predecía como más o menos suspensivos, y les pedimos que evaluaran su nivel de tensión. Los resultados mostraron una correlación significativa: los fragmentos que el modelo puntuaba alto en suspense también eran percibidos como más tensos por los humanos.</p>
+
+<p>Esto no significa que el modelo sea perfecto. Hubo casos donde la predicción falló, normalmente porque el contenido semántico de la historia influía de maneras que el modelo no capturaba. Por ejemplo, si el protagonista es un personaje simpático, el lector se preocupa más por él; pero el modelo no representaba simpatía del personaje, solo estructura de la situación. Son limitaciones que futuras versiones tendrían que abordar.</p>
+
+<p>También encontramos que el momento importa. El mismo evento puede generar más o menos suspense dependiendo de cuándo aparece en la historia. Un peligro introducido al principio, cuando el lector aún no se ha vinculado emocionalmente, genera menos tensión que el mismo peligro introducido después de conocer bien al personaje. El modelo captura esto parcialmente a través de la representación de "qué está en juego", pero de forma simplificada.</p>
+
+<p>La utilidad práctica del sistema es que permite generar historias optimizando el suspense. En lugar de generar eventos al azar y esperar que funcionen, el sistema evalúa múltiples continuaciones posibles y elige la que maximiza la tensión narrativa. Es un paso hacia sistemas de generación que tienen en cuenta el efecto emocional, no solo la coherencia lógica.</p>
+
+<p>También es relevante para experiencias interactivas. En un videojuego o una narrativa interactiva donde el jugador toma decisiones, el sistema puede adaptar los eventos en tiempo real para mantener un nivel de suspense adecuado. Si la historia está siendo demasiado predecible, introducir una complicación; si está siendo demasiado caótica, dar un momento de respiro.</p>
+
+  <blockquote>
+    <strong>¿Para qué sirve?</strong> Para que sistemas automáticos de generación de historias puedan predecir el efecto emocional de sus decisiones narrativas, especialmente el suspense. Aplicable a videojuegos, chatbots narrativos, y cualquier sistema que necesite contar historias de forma emocionalmente efectiva.
+  </blockquote>
+</section>
+
+<section>
+  <h2>Si te interesó este…</h2>
+  <ul class="list">
+
+    <li>
+      <div class="paper-link">
+        <div>
+          <a href="improving-the-fitness-function-of-an-evolutionary-suspense-generator-through-sentiment-analysis.html"><strong>Improving the Fitness Function of an Evolutionary Suspense Generator Through Sentiment Analysis</strong></a>
+          <div class="paper-desc">Mejorar un generador evolutivo de suspense incorporando análisis de sentimiento.</div>
+        </div>
+        <div class="paper-meta">2021</div>
+      </div>
+    </li>
+
+    <li>
+      <div class="paper-link">
+        <div>
+          <a href="information-management-in-interactive-and-non-interactive-suspenseful-storytelling.html"><strong>Information management in interactive and non- interactive suspenseful storytelling</strong></a>
+          <div class="paper-desc">Cuánta información prefiere quien juega frente a quien solo mira.</div>
+        </div>
+        <div class="paper-meta">2019</div>
+      </div>
+    </li>
+
+  </ul>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">© 2026 Carlos León Aznar · UCM (DISIA) · ITC</p>
+      <p class="footer-links">
+        <a href="https://www.ucm.es/disia/directorio/?id=28362">UCM</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.ucm.es/itc/carlos-leon">ITC</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://scholar.google.com/citations?user=ZDzpLFUAAAAJ">Google Scholar</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

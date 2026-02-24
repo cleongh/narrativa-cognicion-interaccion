@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>An architecture of narrative memory · Carlos León Aznar</title>
+  <meta name="description" content="Divulgación sobre narrativa computacional, emoción y aprendizaje en sistemas interactivos." />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-name">Carlos León Aznar</span>
+        <span class="brand-tag">Narrativa · cognición · sistemas interactivos</span>
+      </a>
+      <nav class="nav"><a class="nav-link" href="../index.html">Inicio</a><a class="nav-link" href="../papers.html">Papers</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<p class="breadcrumb"><a href="../papers.html">← Volver a la lista</a></p>
+
+<header class="paper-header">
+  <h1>An architecture of narrative memory</h1>
+  <div class="meta-row">2016 <span class='dot'>·</span> Biologically Inspired Cognitive Architectures (Elsevier) <span class='dot'>·</span> DOI: 10.1016/j.bica.2016.04.002</div>
+  <div class="cta-row">
+    <a class="btn primary" href="https://doi.org/10.1016/j.bica.2016.04.002">Ver publicación</a><a class="btn" href="https://doi.org/10.1016/j.bica.2016.04.002">DOI</a>
+  </div>
+</header>
+
+<section>
+<p>¿Y si la narrativa no fuera solo "algo que contamos", sino la forma en que organizamos lo que sabemos? Esta idea no es nueva —psicólogos como Jerome Bruner llevan décadas defendiéndola—, pero tiene implicaciones técnicas que apenas se han explorado. Si la memoria humana está estructurada narrativamente, ¿cómo deberíamos diseñar sistemas artificiales que entiendan y generen historias?</p>
+
+<p>En este artículo propongo una arquitectura cognitiva donde la memoria episódica y parte de la memoria semántica se entienden como estructuras narrativas. No es una metáfora: es una propuesta concreta de cómo representar eventos, relaciones causales, intenciones de agentes y procedimientos de forma que un sistema pueda usarlos para razonar sobre historias.</p>
+
+<p>La idea parte de una observación sobre cómo recordamos. Cuando alguien te pregunta qué hiciste ayer, no accedes a una base de datos de hechos aislados. Reconstruyes una narrativa: "primero pasó X, que causó Y, y como consecuencia decidí Z". Los eventos están ligados por causalidad, temporalidad e intenciones. Y esa estructura narrativa no solo sirve para contar el pasado: también la usamos para planificar el futuro ("si hago X, pasará Y") y para entender a otras personas ("hizo X porque quería Y").</p>
+
+<p>La arquitectura que propongo distingue entre varios tipos de conocimiento. El episódico es el más claramente narrativo: secuencias de eventos situados en tiempo y espacio, con personajes y relaciones causales. Pero también incluyo conocimiento procedimental (cómo se hacen las cosas, que también tiene estructura de secuencia: "para hacer X, primero haces A, luego B, luego C") y semántico (conceptos y sus relaciones, que pueden derivarse de abstraer sobre episodios).</p>
+
+<p>Lo que hace esta arquitectura es integrar estos tipos de conocimiento bajo un mismo formalismo. Un evento episódico ("María abrió la puerta") instancia un esquema procedimental ("abrir puerta: acercarse, girar manilla, empujar") y activa conocimiento semántico ("puerta es parte de edificio, edificio está en ciudad"). Y todo está conectado, de forma que razonar sobre una historia implica recorrer estos enlaces.</p>
+
+<p>¿Para qué sirve esto en la práctica? Para diseñar sistemas narrativos mejores. Si quieres un generador de historias, necesitas que entienda qué es una historia: no solo una secuencia de oraciones, sino una estructura de eventos causalmente conectados con agentes que tienen intenciones. Si quieres un sistema que responda preguntas sobre una historia ("¿por qué hizo María eso?"), necesita representar las motivaciones y las relaciones causales, no solo los hechos.</p>
+
+<p>La arquitectura también conecta con teorías clásicas de memoria y cognición. Comparte ideas con arquitecturas como SOAR (Newell) y ACT-R (Anderson), que también distinguen entre tipos de memoria y usan estructuras simbólicas para representar conocimiento. Pero la orientación es distinta: aquí el foco está en la narrativa como principio organizador, no como un dominio más entre otros.</p>
+
+<p>Una aplicación concreta es el modelado de personajes en sistemas interactivos. Si un personaje de videojuego tiene una "memoria narrativa" de lo que ha hecho y lo que le han hecho, puede comportarse de forma más coherente y recordar interacciones pasadas con el jugador. "La última vez que hablamos, prometiste ayudarme con X" es un tipo de razonamiento narrativo que esta arquitectura soporta de forma natural.</p>
+
+<p>También hay implicaciones para herramientas educativas. Si entendemos cómo estructura la memoria la información que aprende, podemos diseñar experiencias de aprendizaje que aprovechan esa estructura. Contar historias para enseñar no es solo un truco retórico: es una forma de presentar información que encaja con cómo la mente la va a almacenar y recuperar.</p>
+
+<p>El artículo es teórico —propone la arquitectura pero no la implementa completamente—, así que sirve más como punto de partida que como sistema listo para usar. Pero las ideas han influido en trabajos posteriores sobre generación de historias, modelado de emociones y diseño de personajes.</p>
+
+  <blockquote>
+    <strong>¿Para qué sirve?</strong> Para diseñar sistemas narrativos que representen el conocimiento de forma más cercana a cómo lo hacemos los humanos: generadores de historias, modelos de comprensión, personajes con memoria coherente, herramientas educativas.
+  </blockquote>
+</section>
+
+<section>
+  <h2>Si te interesó este…</h2>
+  <ul class="list">
+
+    <li>
+      <div class="paper-link">
+        <div>
+          <a href="quantitative-characteristics-of-humanwritten-short-stories-as-a-metric-for-automated-storytelling.html"><strong>Quantitative Characteristics of Human‑Written Short Stories as a Metric for Automated Storytelling</strong></a>
+          <div class="paper-desc">Medidas para comparar historias humanas con historias generadas automáticamente.</div>
+        </div>
+        <div class="paper-meta">2020</div>
+      </div>
+    </li>
+
+    <li>
+      <div class="paper-link">
+        <div>
+          <a href="empirical-insights-into-short-story-draft-construction.html"><strong>Empirical Insights Into Short Story Draft Construction</strong></a>
+          <div class="paper-desc">Qué cambios hacemos al escribir: del borrador a la historia final, con datos.</div>
+        </div>
+        <div class="paper-meta">2019</div>
+      </div>
+    </li>
+
+  </ul>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">© 2026 Carlos León Aznar · UCM (DISIA) · ITC</p>
+      <p class="footer-links">
+        <a href="https://www.ucm.es/disia/directorio/?id=28362">UCM</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.ucm.es/itc/carlos-leon">ITC</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://scholar.google.com/citations?user=ZDzpLFUAAAAJ">Google Scholar</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

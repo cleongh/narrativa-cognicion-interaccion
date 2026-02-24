@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quantitative Characteristics of Human‑Written Short Stories as a Metric for Automated Storytelling · Carlos León Aznar</title>
+  <meta name="description" content="Divulgación sobre narrativa computacional, emoción y aprendizaje en sistemas interactivos." />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-name">Carlos León Aznar</span>
+        <span class="brand-tag">Narrativa · cognición · sistemas interactivos</span>
+      </a>
+      <nav class="nav"><a class="nav-link" href="../index.html">Inicio</a><a class="nav-link" href="../papers.html">Papers</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<p class="breadcrumb"><a href="../papers.html">← Volver a la lista</a></p>
+
+<header class="paper-header">
+  <h1>Quantitative Characteristics of Human‑Written Short Stories as a Metric for Automated Storytelling</h1>
+  <div class="meta-row">2020 <span class='dot'>·</span> New Generation Computing (Springer) <span class='dot'>·</span> DOI: 10.1007/s00354-020-00111-1</div>
+  <div class="cta-row">
+    <a class="btn primary" href="https://doi.org/10.1007/s00354-020-00111-1">Ver publicación</a><a class="btn" href="https://doi.org/10.1007/s00354-020-00111-1">DOI</a>
+  </div>
+</header>
+
+<section>
+<p>Cuando un sistema genera una historia automáticamente, surge una pregunta incómoda: ¿se parece en algo a lo que escribiría una persona? Es fácil decir "esta historia es buena" o "esta otra es mala", pero esas evaluaciones son subjetivas y difíciles de reproducir. ¿Hay manera de medir objetivamente si una historia generada tiene las características estructurales de las historias humanas?</p>
+
+<p>Este trabajo propone un conjunto de métricas cuantitativas para responder esa pregunta. La idea es sencilla: si analizamos muchas historias escritas por humanos y extraemos patrones estadísticos (cuántos personajes suelen tener, cómo se distribuyen los eventos, qué proporción de texto es diálogo vs narración, etc.), podemos usar esos patrones como referencia para evaluar historias generadas.</p>
+
+<p>Para construir las métricas, recogimos un corpus de historias cortas escritas por personas en condiciones controladas. Les dimos a los participantes un punto de partida (un personaje, una situación inicial) y les pedimos que escribieran una historia de cierta longitud. Luego anotamos cada historia con rasgos estructurales que se usan en muchos generadores automáticos: componentes del plot (incidente incitador, clímax, resolución), relaciones entre personajes, cadenas causales entre eventos, arcos de transformación de los personajes.</p>
+
+<p>Lo que buscamos no es "la historia perfecta", sino "lo típico". ¿Cuántos eventos tiene una historia corta promedio? ¿Qué porcentaje de los eventos están causalmente conectados? ¿Cuántas historias tienen un clímax claro? ¿Cuántas dejan hilos sin resolver? Las respuestas a estas preguntas forman un perfil estadístico de "cómo escriben los humanos historias cortas".</p>
+
+<p>Con ese perfil, podemos evaluar historias generadas automáticamente. Si un sistema genera historias con 50 eventos cuando las humanas tienen 10-15 de media, algo raro pasa. Si genera historias sin ninguna relación causal, está fallando algo estructural. Las métricas no dicen si una historia es "buena" en el sentido estético, pero sí dicen si es "rara" en el sentido estadístico.</p>
+
+<p>También encontramos patrones interesantes en las historias humanas. Por ejemplo, la mayoría de los participantes introdujo el conflicto principal en el primer tercio de la historia, aunque nadie les dijo que lo hicieran. El clímax tendía a estar en el último cuarto. La proporción de diálogo variaba mucho entre autores, pero dentro de cada autor era bastante consistente. Estos patrones son útiles como reglas de diseño para generadores: si quieres que tu sistema genere historias "de aspecto humano", estas estadísticas te dicen hacia dónde apuntar.</p>
+
+<p>Una limitación importante es que las métricas son estructurales, no semánticas. Pueden decir "esta historia tiene cinco eventos y dos personajes", pero no "esta historia tiene sentido" o "esta historia es emocionante". Para eso harían falta métricas de otro tipo (coherencia, interés, sorpresa) que son mucho más difíciles de definir objetivamente.</p>
+
+<p>Otra limitación es que el corpus es de historias cortas escritas en condiciones de laboratorio. Las novelas profesionales probablemente tienen estadísticas distintas, y las historias escritas sin restricciones de tiempo o tema también. Las métricas sirven para el dominio específico donde se recogieron los datos.</p>
+
+<p>Dicho esto, el trabajo aporta algo que faltaba: una forma de comparar historias generadas con historias humanas que no dependa de evaluaciones subjetivas. Un sistema de generación puede usar estas métricas como parte de su función de evaluación, o como diagnóstico para detectar problemas ("tus historias tienen demasiados personajes sin desarrollar").</p>
+
+  <blockquote>
+    <strong>¿Para qué sirve?</strong> Para evaluar de manera cuantitativa si las historias generadas automáticamente se parecen estructuralmente a las escritas por humanos. Útil para desarrolladores de sistemas de generación narrativa, investigadores en creatividad computacional y diseñadores de experiencias interactivas.
+  </blockquote>
+</section>
+
+<section>
+  <h2>Si te interesó este…</h2>
+  <ul class="list">
+
+    <li>
+      <div class="paper-link">
+        <div>
+          <a href="empirical-insights-into-short-story-draft-construction.html"><strong>Empirical Insights Into Short Story Draft Construction</strong></a>
+          <div class="paper-desc">Qué cambios hacemos al escribir: del borrador a la historia final, con datos.</div>
+        </div>
+        <div class="paper-meta">2019</div>
+      </div>
+    </li>
+
+    <li>
+      <div class="paper-link">
+        <div>
+          <a href="an-architecture-of-narrative-memory.html"><strong>An architecture of narrative memory</strong></a>
+          <div class="paper-desc">Una arquitectura cognitiva donde la memoria se organiza con estructuras narrativas.</div>
+        </div>
+        <div class="paper-meta">2016</div>
+      </div>
+    </li>
+
+  </ul>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">© 2026 Carlos León Aznar · UCM (DISIA) · ITC</p>
+      <p class="footer-links">
+        <a href="https://www.ucm.es/disia/directorio/?id=28362">UCM</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.ucm.es/itc/carlos-leon">ITC</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://scholar.google.com/citations?user=ZDzpLFUAAAAJ">Google Scholar</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
